@@ -13,6 +13,7 @@ public class Main {
     empleados.add(new Empleado("Chikorita", "Poke", 350000f, "Gerente"));
     empleados.add(new Empleado("Achu", "Sca", -50000f, "Gerente"));
     empleados.add(new Empleado("pepe", "asd", 50000f, "Gerente"));
+    empleados.add(new Empleado("Luis", "biri", 40000f, "Seguridad"));
     List<Empleado> gerentes = empleados.stream()
         .filter(g -> g.getPuesto().equals("Gerente")).collect(Collectors.toList());
 
